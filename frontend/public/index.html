@@ -361,6 +361,13 @@
 
         update();
     };
+    const API_URL = "https://ecocash-loan-backend.onrender.com";
+
+fetch(`${API_URL}/api/data`)
+  .then(response => response.json())
+  .then(data => {
+    console.log(data);
+  });
 </script>
 
 </body>
