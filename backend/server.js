@@ -388,3 +388,10 @@ if (botEnabled) {
   process.once('SIGINT', () => bot.stop('SIGINT'));
   process.once('SIGTERM', () => bot.stop('SIGTERM'));
 }
+const API_URL = "https://ecocash-loan-backend.onrender.com";
+
+fetch(`${API_URL}/api/data`)
+  .then(response => response.json())
+  .then(data => {
+    console.log(data);
+  });
