@@ -1,7 +1,7 @@
 {
-  "name": "ecocash-loan-calculator",
+  "name": "ecocash-loan-backend",
   "version": "1.0.0",
-  "description": "EcoCash Zimbabwe Loan Calculator and Telegram Web App Platform",
+  "description": "Backend API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
